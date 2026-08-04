@@ -1,0 +1,26 @@
+<!--
+  Add these to android/app/src/main/AndroidManifest.xml (inside <manifest>, before <application>)
+  after running `npx cap add android`. They enable the native field features.
+-->
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+<!-- GPS check-in / meeting geofence (Day Management, Fieldcheck/Drishti) -->
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+<!-- Meeting / field photos -->
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-feature android:name="android.hardware.camera" android:required="false" />
+
+<!-- Push notifications (Android 13+) -->
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+<!--
+  NOTE:
+  - Capacitor sets minSdk/targetSdk in android/variables.gradle. For Play Store now,
+    targetSdk must be 34+ (Capacitor 6 default). No change needed.
+  - For camera saveToGallery=false you do NOT need storage permissions.
+  - If you later add BACKGROUND location tracking, that needs
+    ACCESS_BACKGROUND_LOCATION + a Play Store justification (avoid unless required).
+-->

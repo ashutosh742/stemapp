@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Capacitor generated native project (rebuilt in CI)
+android/
+ios/
+
+# Build output
+www/build/
+*.apk
+*.aab
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

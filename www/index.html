@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>STEM App</title>
+  <style>
+    html,body{margin:0;height:100%;background:#1E2761;color:#fff;font-family:Arial,sans-serif}
+    .wrap{display:flex;align-items:center;justify-content:center;height:100%;flex-direction:column}
+  </style>
+</head>
+<body>
+  <!--
+    Capacitor loads server.url (https://stemapp.in) directly in the WebView, so this
+    file is only a fallback shown if the device is offline before the site loads.
+  -->
+  <div class="wrap">
+    <h2>STEM App</h2>
+    <p id="msg">Loading…</p>
+  </div>
+  <script>
+    // If offline, tell the user instead of a blank screen.
+    if (!navigator.onLine) {
+      document.getElementById('msg').textContent = 'No internet connection. Please reconnect.';
+    }
+  </script>
+</body>
+</html>

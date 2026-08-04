@@ -1,0 +1,23 @@
+{
+  "appId": "in.stemapp.crm",
+  "appName": "STEM App",
+  "webDir": "www",
+  "server": {
+    "url": "https://stemapp.in",
+    "cleartext": false,
+    "allowNavigation": ["stemapp.in", "*.stemapp.in"]
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#1E2761",
+      "showSpinner": false
+    },
+    "PushNotifications": {
+      "presentationOptions": ["badge", "sound", "alert"]
+    }
+  }
+}
